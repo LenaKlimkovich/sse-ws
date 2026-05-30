@@ -1,0 +1,152 @@
+* {
+  font-size: 20px;
+}
+
+#popup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 60px;
+  width: 40%;
+  height: 200px;
+  border: 1px solid black;
+  border-radius: 15px;
+  font-size: 20px;
+}
+
+.popup-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  gap: 15px;
+}
+
+.popup-content h2 {
+  font-weight: normal;
+}
+
+#nickname {
+  width: 80%;
+  padding: 10px;
+}
+.continue {
+  width: 60%;
+  height: 40px;
+  background-color: #fff;
+  font-size: 18px;
+  border-radius: 13px;
+  border: 1px solid black;
+  margin-bottom: 20px;
+}
+
+.chat-container {
+  display: flex;
+  width: 100%;
+  height: 50vh;
+  padding: 30px;
+  position: relative;
+}
+
+/* Левая панель */
+.users-panel {
+  width: 15%;
+  min-height: calc(100%- 100px);
+  background: #fff;
+  border: 1px solid #000;
+  border-right-width: 0;
+  border-radius: 15px;
+  position: relative;
+  z-index: 1;
+  padding: 10px;
+}
+
+/* Убираем маркеры */
+#users-list {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.round {
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+.hidden {
+  display: none;
+}
+
+#users-list li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+/* Правая панель (чат) */
+.chat-main {
+  width: 60%;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 15px;
+  position: relative;
+  top: -10px;
+  left: -40px;
+  z-index: 2;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+}
+#message-input {
+  width: 97%;
+  height: 30px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.users-panel ul {
+  list-style: none;
+}
+.message {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+}
+
+.name-time-date {
+  color: red;
+  margin-bottom: 8px;
+}
+
+.mine {
+  display: flex;
+  justify-content: end;
+  text-align: right;
+  margin-bottom: 30px;
+}
+
+.other {
+  display: flex;
+  justify-content: start;
+  text-align: left;
+}

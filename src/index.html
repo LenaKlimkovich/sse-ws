@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sse-ws</title>
+</head>
+
+<body>
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2>Выберите псевдоним</h2>
+      <input type="text" id="nickname" autocomplete="off">
+      <button class="continue">Продолжить</button>
+    </div>
+  </div>
+  <div class="chat-container hidden">
+    <div class="users-panel">
+      <ul id="users-list"></ul>
+    </div>
+
+    <div class="chat-main">
+      <div class="messages"></div>
+
+      <div class="chat-input">
+        <input id="message-input" type="text" placeholder="Type your message here">
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
